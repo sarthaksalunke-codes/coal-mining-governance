@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CoalGov AI | Smart Mine Governance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">C</span><span>CoalGov <b>AI</b></span></div>
+      <div class="site-picker"><span class="pulse"></span><div><small>ACTIVE PORTFOLIO</small><strong>Eastern Coalfields</strong></div><span>âŒ„</span></div>
+      <nav>
+        <a class="active" href="#overview"><span>â–¦</span> Command centre</a>
+        <a href="#compliance"><span>â—‰</span> Compliance registry <em>12</em></a>
+        <a href="#inspections"><span>âŒ•</span> Inspections</a>
+        <a href="#field"><span>âŒ–</span> Field activity</a>
+        <a href="#contractors"><span>â™™</span> Contractors</a>
+        <a href="#documents"><span>â–¤</span> Documents</a>
+        <a href="#map"><span>âŒ˜</span> GIS command map</a>
+      </nav>
+      <div class="sidebar-bottom"><a href="#settings"><span>âš™</span> Settings</a><div class="user"><div class="avatar">SA</div><div><strong>S. Agarwal</strong><small>Corporate Safety</small></div><button aria-label="More options">â‹®</button></div></div>
+    </aside>
+
+    <main>
+      <header>
+        <div><p class="eyebrow">TUESDAY, 25 AUGUST 2026</p><h1>Good morning, Suresh.</h1><p class="subhead">Here is your governance pulse across <strong>18 mines</strong>.</p></div>
+        <div class="header-actions"><button class="icon-button" title="Notifications">â™§<i></i></button><button class="outline-button" id="exportButton">â‡© Export report</button><button class="primary-button" id="reportButton">ï¼‹ New field report</button></div>
+      </header>
+
+      <section class="alert-strip"><div class="alert-icon">!</div><div><strong>Attention needed</strong><span>3 statutory returns are due this week and 2 critical observations are past their closure SLA.</span></div><button id="reviewButton">Review now â†’</button></section>
+
+      <section class="metrics" id="overview">
+        <article class="metric-card"><div class="metric-label"><span>Portfolio compliance</span><span class="good-dot"></span></div><div class="metric-value">92.4<small>%</small></div><div class="trend positive">â†— 2.1% <span>vs last month</span></div><div class="mini-bars"><i style="height:38%"></i><i style="height:50%"></i><i style="height:45%"></i><i style="height:62%"></i><i style="height:57%"></i><i style="height:73%"></i><i style="height:81%"></i><i style="height:88%"></i></div></article>
+        <article class="metric-card"><div class="metric-label"><span>Open observations</span><span class="warning-dot"></span></div><div class="metric-value">47</div><div class="trend negative">â†— 8 <span>since last week</span></div><div class="split-bar"><i style="width:19%"></i><i style="width:28%"></i><i style="width:53%"></i></div><div class="bar-labels"><span><b></b>Critical 9</span><span><b></b>Major 13</span><span><b></b>Minor 25</span></div></article>
+        <article class="metric-card"><div class="metric-label"><span>Actions within SLA</span><span class="good-dot"></span></div><div class="metric-value">86<small>%</small></div><div class="trend neutral">38 due in next 7 days</div><div class="progress"><i style="width:86%"></i></div><div class="progress-caption"><span>406 closed on time</span><span>472 total</span></div></article>
+        <article class="metric-card risk-card"><div class="metric-label"><span>AI risk watch</span><span class="ai-badge">AI</span></div><div class="risk-content"><div class="risk-score"><span>HIGH</span><strong>7.8</strong><small>/ 10</small></div><div><strong>Rajmahal OCP</strong><p>Repeated environmental deviations</p></div></div><button class="text-button">View risk explanation â†’</button></article>
+      </section>
+
+      <section class="grid-two">
+        <article class="panel compliance-panel" id="compliance"><div class="panel-heading"><div><p class="eyebrow">COMPLIANCE CONTROL</p><h2>Upcoming statutory obligations</h2></div><button class="text-button">View registry â†’</button></div><div class="table-wrap"><table><thead><tr><th>OBLIGATION</th><th>MINE / OWNER</th><th>DUE</th><th>STATUS</th></tr></thead><tbody id="complianceRows"><tr><td><strong>Monthly environmental statement</strong><small>Environment Protection Rules</small></td><td>Rajmahal OCP <small>R. Singh</small></td><td><strong class="due-today">Today</strong></td><td><span class="status pending">Evidence pending</span></td></tr><tr><td><strong>DGMS return â€“ Form IV</strong><small>Mine Safety Regulations</small></td><td>Jhanjra UG <small>M. Khan</small></td><td>27 Aug</td><td><span class="status progress">In review</span></td></tr><tr><td><strong>Contract labour register</strong><small>CLRA Act</small></td><td>All mines <small>HR Operations</small></td><td>29 Aug</td><td><span class="status ontrack">On track</span></td></tr><tr><td><strong>Quarterly production return</strong><small>Ministry of Coal</small></td><td>Kunustoria <small>A. Prasad</small></td><td>31 Aug</td><td><span class="status ontrack">On track</span></td></tr></tbody></table></div></article>
+
+        <article class="panel risk-panel"><div class="panel-heading"><div><p class="eyebrow">AI PRIORITIZATION</p><h2>Risk signals</h2></div><button class="dots">â€¢â€¢â€¢</button></div><div class="risk-list"><div class="risk-item critical"><span class="risk-index">01</span><div><strong>Rajmahal OCP</strong><p>Dust-monitoring readings exceed baseline for 4 days</p><span class="tag">Environment</span></div><b>9.2</b></div><div class="risk-item major"><span class="risk-index">02</span><div><strong>Sonepur Bazari</strong><p>14 corrective actions approaching SLA breach</p><span class="tag">Safety</span></div><b>8.5</b></div><div class="risk-item major"><span class="risk-index">03</span><div><strong>Jhanjra UG</strong><p>Contractor training records incomplete</p><span class="tag">Labour</span></div><b>7.7</b></div></div><button class="wide-button">Open AI risk workbench <span>â†’</span></button></article>
+      </section>
+
+      <section class="grid-two lower-grid">
+        <article class="panel activity-panel" id="inspections"><div class="panel-heading"><div><p class="eyebrow">LIVE FIELD FEED</p><h2>Recent activity</h2></div><button class="filter-button">â—« All mines</button></div><div class="activity-list"><div class="activity"><div class="activity-icon inspection">âŒ•</div><div><strong>Roof support inspection submitted</strong><p>Jhanjra UG Â· 12 minutes ago <span>â€¢</span> <b>Geo-verified</b></p></div><span class="status progress">1 action raised</span></div><div class="activity"><div class="activity-icon safety">âš </div><div><strong>Unsafe condition reported</strong><p>Sonepur Bazari Â· 34 minutes ago <span>â€¢</span> M. Tirkey</p></div><span class="status pending">Major</span></div><div class="activity"><div class="activity-icon document">â–¤</div><div><strong>Environmental permit digitized</strong><p>Rajmahal OCP Â· 1 hour ago <span>â€¢</span> OCR confidence 98%</p></div><span class="status ontrack">Verified</span></div><div class="activity"><div class="activity-icon contractor">â™™</div><div><strong>Contractor attendance synced</strong><p>Kunustoria Â· 2 hours ago <span>â€¢</span> 184 workers</p></div><span class="status ontrack">Complete</span></div></div></article>
+
+        <article class="panel map-panel" id="map"><div class="panel-heading"><div><p class="eyebrow">GIS COMMAND MAP</p><h2>Mine portfolio health</h2></div><div class="map-legend"><span><i class="green"></i> Healthy</span><span><i class="orange"></i> Watch</span><span><i class="red"></i> Critical</span></div></div><div class="map-graphic"><div class="map-lines line1"></div><div class="map-lines line2"></div><div class="map-lines line3"></div><div class="map-label l1">JHARKHAND</div><div class="map-label l2">WEST BENGAL</div><button class="mine-pin healthy" style="left:25%;top:33%"><span>2</span><label>Jhanjra UG</label></button><button class="mine-pin critical" style="left:50%;top:60%"><span>!</span><label>Rajmahal OCP</label></button><button class="mine-pin watch" style="left:72%;top:30%"><span>1</span><label>Sonepur Bazari</label></button><button class="mine-pin healthy" style="left:78%;top:72%"><span>3</span><label>Kunustoria</label></button><div class="map-card"><b>18</b><span>active mines</span><b>6</b><span>live field teams</span></div></div></article>
+      </section>
+    </main>
+
+    <div class="modal-backdrop" id="modalBackdrop" hidden><section class="report-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="close" id="closeModal" aria-label="Close">Ã—</button><p class="eyebrow">MOBILE FIELD WORKFLOW</p><h2 id="modalTitle">Create field report</h2><p class="modal-copy">Your report will be time-stamped and geo-tagged when submitted from the field app.</p><form id="reportForm"><label>Report type<select required><option value="">Choose type</option><option>Safety observation</option><option>Inspection finding</option><option>Environmental observation</option><option>Incident report</option></select></label><label>Mine site<select required><option value="">Choose mine</option><option>Rajmahal OCP</option><option>Jhanjra UG</option><option>Sonepur Bazari</option><option>Kunustoria</option></select></label><label>Observation<textarea required placeholder="Describe the condition, action required, and affected area..."></textarea></label><div class="form-actions"><button type="button" class="outline-button" id="saveDraft">Save draft</button><button class="primary-button" type="submit">Submit report â†’</button></div></form></section></div>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
+
